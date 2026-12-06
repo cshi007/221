@@ -6,7 +6,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cshi007/dsh-workspace-switcher.git"
+    "url": "git+https://github.com/cshi007/221.git"
   },
   "description": "Adds a switchable custom panel to the sidebar's workspace area: a dropdown that returns to the conversation last open in the chosen workspace, the current workspace's running state and sessions, a confirmed delete of the current workspace, and automatic attachment of ungrouped sessions to the workspace of their folder.",
   "exports": {
