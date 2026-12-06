@@ -24,7 +24,7 @@
  * registration only through the host's own service, after confirmation.
  */
 window.__ModuleLoader__.load({
-  id: '@local/workspace-switcher',
+  id: '221-dashboard',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

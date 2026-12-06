@@ -1,3 +1,3 @@
 - insert:
-    - id: workspace-switcher
-      name: '@local/workspace-switcher'
+    - id: 221-dashboard
+      name: '221-dashboard'
