@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace dropdown",
+    "description": "Adds a custom panel to the sidebar's workspace area: a dropdown that returns to the conversation last open in the chosen workspace (or starts a new one when it has none), the active workspace's running state, the list of all sessions in that workspace, and a delete button that removes the current workspace from the list after confirmation (the folder and session logs are kept). Whenever a workspace appears, ungrouped sessions whose folder is that workspace are attached to it. A toggle at the bottom of the sidebar, above Settings, switches between the system panel and the custom panel; disabling this plugin leaves only the system panel."
+  }
+}
